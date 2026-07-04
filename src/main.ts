@@ -408,7 +408,9 @@ class TextExpanderSettingTab extends PluginSettingTab {
 
     new Setting(containerEl)
       .setName("Start Prefix")
-      .setDesc("The character that opens the auto-complete box (e.g., : or /)")
+      .setDesc(
+        "Select a character that opens the auto-complete box (e.g., : or /)",
+      )
       .addText((text) =>
         text
           .setPlaceholder(":")
