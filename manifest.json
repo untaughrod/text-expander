@@ -1,0 +1,11 @@
+{
+  "id": "text-expander",
+  "name": "Text Expander",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "A minimalist plugin that expands text based on user created keywords.",
+  "author": "Thales Medeiros",
+  "authorUrl": "https://www.untaughrod.com/",
+  "fundingUrl": "https://ko-fi.com/untaughrod",
+  "isDesktopOnly": false
+}
